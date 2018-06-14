@@ -9,7 +9,7 @@ write.jsp
 modify.jsp
 
 //권혜진
-FrontController
+FrontController - viewList.bo, read.bo, write.bo, modify.bo
 
 //김창영
 BoardDAO - int writeArticle(BoardDTO dto), readArticle(int seq), List<BoardDTO> viewList(), modifyArticle(BoardDTO dto), removeArticle(int seq), getPageNavi()
